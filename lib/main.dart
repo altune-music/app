@@ -134,6 +134,13 @@ class _MyAppState extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      // Dev-only: store-listing captures run via `flutter drive
+      // --dart-define=CAPTURE_MODE=true`, which drops the debug banner so
+      // screenshots are shippable without post-processing.
+      debugShowCheckedModeBanner: !const bool.fromEnvironment(
+        'CAPTURE_MODE',
+        defaultValue: false,
+      ),
       builder: (context, child) {
         return Dpad(
           restoreFocus: false,

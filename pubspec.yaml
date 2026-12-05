@@ -56,6 +56,8 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  integration_test:
+    sdk: flutter
   # Path provider interface mock (fake platform) for persistence tests
   path_provider_platform_interface: ^2.1.0
   # HTTP client for tests

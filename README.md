@@ -33,19 +33,13 @@ No sign-ups, no trackers, no clutter. Just music.
 
 ## Screenshots
 
-<div align="center">
-  <figure>
-    <img src="assets/screenshots/search_songs.png" alt="Song search results" width="49%">
-    <img src="assets/screenshots/search_album.png" alt="Album search results" width="49%">
-    <figcaption>Search songs and albums from your phone, tablet, or TV.</figcaption>
-  </figure>
-  <br>
-  <figure>
-    <img src="assets/screenshots/album.png" alt="Album detail view" width="49%">
-    <img src="assets/screenshots/player.png" alt="Now playing" width="49%">
-    <figcaption>Browse albums and play with the full-screen player.</figcaption>
-  </figure>
-</div>
+| Library | Search songs | Search albums |
+|---|---|---|
+| ![Library home](assets/screenshots/phone/library_home.png) | ![Search songs](assets/screenshots/phone/search_songs.png) | ![Search albums](assets/screenshots/phone/search_album.png) |
+
+| Album | Player | Queue |
+|---|---|---|
+| ![Album](assets/screenshots/phone/album.png) | ![Player](assets/screenshots/phone/player.png) | ![Queue](assets/screenshots/phone/queue.png) |
 
 ## Installation
 
